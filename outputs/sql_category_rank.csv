@@ -1,0 +1,17 @@
+region,category,revenue,revenue_rank
+East,Electronics,1917770.0,1
+East,Home,542740.0,2
+East,Fashion,388760.0,3
+East,Grocery,184205.0,4
+North,Electronics,3601790.0,1
+North,Home,1141415.0,2
+North,Fashion,854800.0,3
+North,Grocery,367010.0,4
+South,Electronics,2767770.0,1
+South,Home,781330.0,2
+South,Fashion,760560.0,3
+South,Grocery,303555.0,4
+West,Electronics,2708100.0,1
+West,Home,762410.0,2
+West,Fashion,550320.0,3
+West,Grocery,252910.0,4

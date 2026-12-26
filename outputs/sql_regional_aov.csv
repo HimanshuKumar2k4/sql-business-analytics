@@ -1,0 +1,5 @@
+region,orders,revenue,avg_order_value
+North,902,5965015.0,6613.1
+South,734,4613215.0,6285.03
+West,648,4273740.0,6595.28
+East,442,3033475.0,6863.07
